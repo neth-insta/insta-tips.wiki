@@ -1,1 +1,1 @@
-Welcome to the insta-tips wiki!
+## Welcome to the insta-tips wiki!
